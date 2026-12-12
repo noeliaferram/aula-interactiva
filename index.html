@@ -1,0 +1,100 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Aula interactiva · Las fuerzas</title><style>*{box-sizing:border-box}body{margin:0;background:#eef2f8;color:#182b45;font:18px system-ui,sans-serif}main{max-width:850px;margin:auto;padding:20px}header{background:#173759;color:white;border-radius:20px;padding:24px}h1{margin:8px 0}section{background:white;border:1px solid #dce5ef;border-radius:20px;padding:22px;margin-top:18px}button,select{font:inherit;border:1px solid #bdcde0;background:white;color:inherit;padding:14px;border-radius:12px;min-height:48px;cursor:pointer}select,.option{width:100%;margin:7px 0}.option{text-align:left}.selected{background:#e8f1ff;border-color:#215fa8}.good{background:#e5f7ea;border-color:#218454}.bad{background:#ffebe7;border-color:#c85549}.primary{background:#215fa8;color:white;width:100%}button:disabled{opacity:.55}.stats{display:flex;gap:10px;margin:15px 0}.stats div{flex:1;background:#eff5fb;text-align:center;padding:12px;border-radius:12px}.stats b{display:block;font-size:26px}.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.nav button{flex:1}progress{width:100%;accent-color:#2878af}small{color:#60738b}header small{color:#d5e4f4}#feedback{line-height:1.6;margin:14px 0}.diagram{text-align:center;background:#eff5fb;padding:18px;font-size:24px;border-radius:12px}.line{display:flex;justify-content:space-between;margin-top:12px}</style><main><header><small>FÍSICA Y QUÍMICA · 2.º ESO</small><h1>Las fuerzas</h1>Tema 6 · Entrenamiento interactivo</header><section><label for="topic">Elige un bloque</label><select id="topic"></select><div class="stats"><div>Aciertos<b id="ok"></b></div><div>Fallos<b id="bad"></b></div><div>Nota<b id="grade"></b></div></div><small id="status"></small><progress id="progress"></progress><div id="question"></div><div id="feedback" aria-live="polite"></div><div class="nav"><button id="prev">← Anterior</button><button id="next">Siguiente →</button></div><div class="nav"><button id="retry">Repetir fallos</button><button id="back" hidden>Volver al bloque</button><button id="reset">Reiniciar bloque</button></div></section><section><h2>Progreso por temas</h2><div id="summary"></div></section><small>El progreso se guarda en este navegador. No se envían respuestas a ningún servidor.</small></main><script>
+const topics=['Concepto y efectos','Características','Composición de fuerzas','Elasticidad','Presión','Leyes de Newton','Fuerzas en la naturaleza','Masa y peso','Gravitación universal','Rozamiento','Fuerza eléctrica','Fuerza magnética','Fórmulas y unidades','Máquinas simples (extra)'];
+const raw=`0|¿Qué puede producir una fuerza?|Una deformación o un cambio en el movimiento|Solo una deformación|Un aumento de masa|Un cambio de sustancia|Puede deformar un cuerpo o modificar su movimiento.
+0|Al frenar una bicicleta se produce principalmente…|Una alteración del movimiento|Una deformación|Un aumento de masa|Una electrización|Se modifica su velocidad.
+0|Al aplastar una esponja se produce…|Una deformación|Un aumento de masa|Un cambio de sustancia|Una electrización|La esponja cambia de forma.
+0|Para que exista una fuerza debe existir…|Una interacción entre cuerpos|Una máquina|Movimiento|Electricidad|Las fuerzas surgen de interacciones.
+0|¿En qué unidad se mide la fuerza?|Newton (N)|Kilogramo (kg)|Pascal (Pa)|Metro (m)|El newton es la unidad del SI.
+0|¿Qué instrumento mide fuerzas?|Dinamómetro|Balanza|Termómetro|Barómetro|El dinamómetro utiliza un muelle.
+1|¿Cómo se representan gráficamente las fuerzas?|Mediante vectores|Mediante círculos|Solo con números|Solo con puntos|Los vectores representan las características de una fuerza.
+1|¿Qué indica la intensidad?|El valor de la fuerza|La dirección|El punto de aplicación|El sentido|También se denomina módulo.
+1|¿Qué es la dirección?|La línea sobre la que actúa la fuerza|El valor en newtons|La punta de la flecha|El lugar donde se aplica|Puede ser horizontal, vertical u oblicua.
+1|¿Qué indica el sentido?|Hacia dónde actúa la fuerza|La masa|La unidad|La longitud exclusivamente|Por ejemplo, hacia arriba o hacia abajo.
+1|Una fuerza hacia arriba y otra hacia abajo tienen…|Misma dirección y distinto sentido|Distinta dirección y mismo sentido|Misma dirección y sentido|Distinta dirección y sentido|Ambas tienen dirección vertical.|↑     ↓
+1|¿Qué representa la longitud de un vector?|La intensidad según la escala|La masa|El tiempo|El punto de aplicación|A igual escala, mayor longitud significa mayor fuerza.
+1|¿Dónde comienza el vector de una fuerza?|En el punto de aplicación|En cualquier lugar|En la punta|Siempre fuera del cuerpo|El origen identifica dónde se aplica.
+2|¿Qué es la fuerza resultante?|La fuerza equivalente al conjunto de fuerzas sobre un cuerpo|La mayor de todas|La suma de las masas|El rozamiento|Representa el efecto conjunto sobre la traslación.
+2|Dos fuerzas de igual dirección y sentido…|Se suman|Se restan|Se multiplican|Se anulan siempre|Se suman sus intensidades.|→   →
+2|Dos fuerzas de igual dirección y sentido contrario…|Se restan|Se suman siempre|Se dividen|Se multiplican|La resultante apunta hacia la fuerza mayor si no son iguales.|→   ←
+2|¿Hacia dónde apunta la resultante?|Izquierda|Derecha|Arriba|Abajo|La fuerza de 12 N es mayor.|12 N  ←  ■  →  5 N
+2|Dos fuerzas iguales y opuestas sobre un cuerpo tienen resultante…|Nula|Mayor que ambas|Igual a una de ellas|Perpendicular|Sus efectos sobre la traslación se compensan.|8 N  ←  ■  →  8 N
+2|¿Qué método permite calcular la resultante de fuerzas perpendiculares?|Teorema de Pitágoras|Resta|Regla de tres|Multiplicación|Forman un ángulo de 90°.|↑  ● →
+2|¿Cómo se dibuja la resultante de fuerzas perpendiculares?|Diagonal del rectángulo desde el origen|Siempre horizontal|Siempre vertical|En sentido contrario a ambas|Se completa el rectángulo y se dibuja su diagonal.
+2|¿Se pueden componer fuerzas sobre cuerpos distintos para hallar la resultante de uno de ellos?|No|Sí, siempre|Solo si son iguales|Solo si son gravitatorias|Hay que considerar las fuerzas que actúan sobre ese mismo cuerpo.
+3|Al aumentar la fuerza sobre un muelle dentro de su límite elástico…|Aumenta su deformación|Disminuye su deformación|Pierde masa|No cambia|El alargamiento es proporcional a la fuerza aplicada.
+3|¿Qué cuerpo recupera su forma normalmente?|Un muelle dentro de su límite elástico|Una lata aplastada|Plastilina deformada|Papel arrugado|Los cuerpos elásticos recuperan su forma.
+3|¿Qué contiene un dinamómetro?|Un muelle elástico|Un imán necesariamente|Una polea|Una batería necesariamente|El alargamiento del muelle permite medir la fuerza.
+3|¿Qué muelle se alarga más con la misma fuerza?|El menos rígido|El más rígido|Ambos siempre igual|Ninguno|El menos rígido se deforma más.
+4|¿Qué es la presión?|Fuerza perpendicular por unidad de superficie|Masa por tiempo|Superficie por masa|Velocidad|Se expresa mediante p = F/S.
+4|Con la misma fuerza y menor superficie, la presión…|Aumenta|Disminuye|No cambia|Se anula|La presión es inversamente proporcional a la superficie.
+4|¿Por qué los esquís son largos y anchos?|Para disminuir la presión sobre la nieve|Para aumentar el peso|Para aumentar la gravedad|Para disminuir la masa|Una mayor superficie reduce la presión.
+4|¿Qué ejerce mayor presión con igual fuerza?|Un tacón fino|Una suela ancha|Ambos igual|Depende solo de la masa|El tacón tiene menor superficie de apoyo.
+4|Si duplicamos fuerza y superficie, la presión…|Permanece constante|Se duplica|Se reduce a la mitad|Se cuadruplica|El cociente no cambia.
+4|¿Cuál es la unidad de presión?|Pascal|Newton|Kilogramo|Julio|El símbolo es Pa.
+5|¿Cómo se llama la primera ley de Newton?|Principio de inercia|Ley de gravitación|Ley de la palanca|Ley de presión|Describe el movimiento si la resultante es cero.
+5|Si la fuerza resultante es cero, un cuerpo…|Permanece en reposo o en MRU|Siempre se detiene|Siempre acelera|Pierde masa|Su velocidad no cambia.
+5|Al frenar un autobús, los pasajeros tienden a avanzar por…|La inercia|El magnetismo|La electricidad|La deformación|Tienden a conservar su velocidad.
+5|¿Cuál es la segunda ley de Newton?|F = m · a|F = m/a|F = m + a|F = a/m|La fuerza resultante es masa por aceleración.
+5|Con igual fuerza resultante, ¿qué carrito acelera más?|El vacío|El lleno|Ambos igual|Ninguno|El de menor masa adquiere mayor aceleración.
+5|Si aumenta la fuerza resultante y la masa no cambia, la aceleración…|Aumenta|Disminuye|No cambia|Es cero|Son directamente proporcionales.
+5|Si aumenta la masa y la fuerza resultante no cambia, la aceleración…|Disminuye|Aumenta|No cambia|Se duplica|Son inversamente proporcionales.
+5|Si la resultante es nula, la aceleración vale…|Cero|9,8 m/s²|Depende de la velocidad inicial|No puede saberse|F = m · a.
+5|Las fuerzas de acción y reacción actúan sobre…|Cuerpos distintos|El mismo cuerpo|Solo cuerpos en reposo|Solo imanes|No se anulan sobre un mismo cuerpo.
+5|Un nadador empuja agua hacia atrás y avanza. ¿Qué ley explica esto?|Tercera ley de Newton|Primera ley exclusivamente|Ley de presión|Ley de gravitación|El agua ejerce una fuerza opuesta sobre el nadador.
+6|¿Qué fuerza mantiene a la Luna en órbita?|Gravitatoria|Eléctrica|Magnética|Rozamiento|La atracción gravitatoria mantiene la órbita.
+6|¿Qué fuerza interviene al frenar una bicicleta?|Rozamiento|Magnética|Eléctrica|Gravitatoria exclusivamente|El rozamiento permite frenar.
+6|¿Qué fuerza atrae el pelo hacia un globo electrizado?|Eléctrica|Magnética|Gravitatoria|Elástica|Se trata de una interacción electrostática.
+6|¿Qué fuerza orienta una brújula?|Magnética|Eléctrica|Rozamiento|Elástica|La brújula responde al campo magnético terrestre.
+6|¿Cuál necesita contacto entre superficies?|Rozamiento|Gravitatoria|Eléctrica|Magnética|El rozamiento se produce entre superficies en contacto.
+7|¿Qué es el peso?|La fuerza gravitatoria sobre un cuerpo|La cantidad de materia|El volumen|La densidad|Es una fuerza.
+7|¿En qué unidad se mide la masa?|Kilogramo|Newton|Pascal|Metro|La masa se mide en kg.
+7|¿Qué cambia al viajar de la Tierra a Marte?|El peso|La masa|La cantidad de materia|La unidad de masa|Cambia la gravedad.
+7|¿Cuál es la gravedad terrestre aproximada?|9,8 m/s²|1,6 m/s²|98 m/s²|0 m/s²|Es el valor habitual en la superficie terrestre.
+7|¿Dónde pesa más una misma persona?|Al nivel del mar|En la cima del Everest|Igual en ambos lugares|En cualquier lugar del espacio|Al aumentar la altitud disminuye ligeramente la gravedad.
+7|¿Cuál es la expresión del peso?|P = m · g|P = m/g|P = g/m|P = m + g|Se multiplica masa por gravedad.
+7|¿En qué planeta pesaría más una persona?|Júpiter|Marte|Mercurio|Tierra|Júpiter presenta mayor gravedad que los otros planetas indicados.
+7|¿Qué afirmación es correcta?|Mi masa es de 50 kg|Mi peso es de 50 kg|Mi masa es de 50 N|Mi gravedad es de 50 kg|Los kg expresan masa.
+8|La fuerza gravitatoria entre masas es…|Siempre atractiva|Siempre repulsiva|A veces repulsiva|Siempre nula|Las masas se atraen.
+8|Si aumenta la distancia entre dos masas, su atracción…|Disminuye|Aumenta|No cambia|Se vuelve repulsiva|La fuerza disminuye con la distancia.
+8|Si aumentan las masas a igual distancia, la fuerza gravitatoria…|Aumenta|Disminuye|Se anula|Se vuelve eléctrica|Depende del producto de las masas.
+8|Las fuerzas gravitatorias entre Tierra y Luna tienen…|Igual módulo y sentidos contrarios|Distinto módulo necesariamente|Mismo sentido|Distinta dirección|Actúan sobre cuerpos diferentes.|Tierra  →     ←  Luna
+8|Si duplicamos la distancia entre dos masas, su atracción…|Se reduce a la cuarta parte|Se duplica|Se reduce a la mitad|Se cuadruplica|La distancia aparece al cuadrado en el denominador.
+8|¿Qué mide un año luz?|Distancia|Tiempo|Velocidad|Fuerza|Es la distancia recorrida por la luz en un año.
+8|¿En qué galaxia está el sistema solar?|Vía Láctea|Andrómeda|Orión|Luna|La Vía Láctea contiene nuestro sistema solar.
+9|La dirección del rozamiento es…|Paralela a la superficie de contacto|Perpendicular al suelo|Siempre vertical|Aleatoria|Se opone al deslizamiento relativo.
+9|Un objeto desliza hacia la derecha. ¿Hacia dónde actúa el rozamiento?|Izquierda|Derecha|Arriba|Abajo|Se opone al deslizamiento.|■  → movimiento
+9|¿Dónde suele costar más arrastrar un armario?|Sobre una alfombra rugosa|Sobre suelo pulido|En ambos siempre igual|En ninguno|La alfombra suele ofrecer mayor rozamiento.
+9|¿Para qué se lubrican engranajes?|Reducir el rozamiento|Aumentar su peso|Aumentar la gravedad|Electrizarlos|El lubricante facilita el movimiento.
+9|¿Cuándo interesa aumentar el rozamiento?|Al frenar un coche|Al deslizarse con esquís|Al lubricar una máquina|Al arrastrar un armario|El agarre permite frenar.
+9|¿Podríamos caminar normalmente sin rozamiento?|No|Sí, mejor|Sí, igual|Solo aumentando la masa|El suelo proporciona agarre.
+10|¿Qué carga tienen los electrones?|Negativa|Positiva|Neutra|Depende del átomo|Los electrones tienen carga negativa.
+10|¿Qué carga tienen los protones?|Positiva|Negativa|Neutra|Ninguna|Los protones tienen carga positiva.
+10|¿Qué carga tienen los neutrones?|Neutra|Positiva|Negativa|Variable|No tienen carga eléctrica neta.
+10|Un cuerpo neutro tiene…|Igual número de protones y electrones|Solo neutrones|Solo electrones|Más protones|Las cargas se compensan.
+10|Si un cuerpo neutro gana electrones queda…|Negativamente cargado|Positivamente cargado|Siempre neutro|Sin protones|Adquiere exceso de carga negativa.
+10|Si un cuerpo neutro pierde electrones queda…|Positivamente cargado|Negativamente cargado|Siempre neutro|Sin protones|Quedan más protones que electrones.
+10|¿Qué ocurre entre estas cargas?|Se atraen|Se repelen|No interactúan|Pierden su carga|Los signos distintos se atraen.|⊕         ⊖
+10|Dos cargas negativas…|Se repelen|Se atraen|Se neutralizan necesariamente|No ejercen fuerzas|Los signos iguales se repelen.|⊖         ⊖
+10|¿Cómo se denomina la transferencia de electrones entre cuerpos?|Electrización|Gravitación|Inercia|Magnetización|Es una forma de electrizar un cuerpo.
+11|¿Cuántos polos tiene un imán ordinario?|Dos|Uno|Tres|Ninguno|Norte y sur.
+11|Dos polos norte…|Se repelen|Se atraen|Se anulan|No interactúan|Los polos iguales se repelen.
+11|¿Qué sucede entre estos imanes?|Se atraen|Se repelen|No interactúan|Se electrizan necesariamente|Los polos enfrentados son distintos.|[ S  N ]     [ S  N ]
+11|Al partir un imán por la mitad obtenemos…|Dos imanes con dos polos cada uno|Un norte y un sur aislados|Dos polos norte aislados|Dos fragmentos necesariamente no magnéticos|Cada fragmento conserva norte y sur.
+11|¿Qué mineral tiene propiedades magnéticas naturales?|Magnetita|Cuarzo|Yeso|Calcita|La magnetita es un imán natural.
+11|¿Qué estudia la relación entre electricidad y magnetismo?|Electromagnetismo|Cinemática|Óptica|Gravitación|Ambos fenómenos están relacionados.
+12|¿Cuál es la fórmula de fuerzas perpendiculares?|F = √(F₁² + F₂²)|F = F₁ + F₂|F = F₁ · F₂|F = F₁/F₂|Se aplica Pitágoras.
+12|¿Cuál es la fórmula de la presión?|p = F/S|p = F · S|p = S/F|p = m · g|Fuerza dividida por superficie.
+12|Si F = m · a, despeja m.|m = F/a|m = F · a|m = a/F|m = F + a|Se divide fuerza por aceleración.
+12|Si P = m · g, despeja g.|g = P/m|g = P · m|g = m/P|g = P + m|Se divide peso por masa.
+12|Si p = F/S, despeja S.|S = F/p|S = p/F|S = F · p|S = F − p|Se divide fuerza por presión.
+12|¿A qué equivale un kilopondio?|9,8 N|1 N|98 N|100 N|Es la equivalencia aproximada.
+12|¿A cuántos cm² equivale un m²?|10 000 cm²|100 cm²|1000 cm²|10 cm²|Se eleva al cuadrado el factor de longitud.
+12|¿A qué equivale un newton?|kg·m/s²|kg/m|kg·m²|kg/s|Se deduce de F = m · a.
+12|¿Cuál es la unidad de aceleración?|m/s²|m/s|N|kg|Variación de velocidad por tiempo.
+12|¿Cuál es la fórmula de gravitación universal?|F = G·m₁·m₂/d²|F = G·d²/(m₁·m₂)|F = G·m₁·m₂·d|F = m·g²|La distancia está al cuadrado en el denominador.
+13|¿Para qué sirve una máquina simple?|Facilitar el trabajo mecánico|Crear energía|Aumentar la masa|Eliminar la gravedad|Facilita la aplicación de fuerzas.
+13|¿Cuáles son los elementos principales de una palanca?|Potencia, resistencia y punto de apoyo|Masa, peso y gravedad|Muelle, escala y gancho|Fuerza, velocidad y tiempo|Son los tres elementos de la palanca.
+13|Una polea fija ideal permite…|Cambiar la dirección o sentido de aplicación de la fuerza|Reducir siempre la fuerza a la mitad|Eliminar el peso|Aumentar la masa|No reduce la magnitud de la fuerza en condiciones ideales.
+13|¿Cuál es un ejemplo de palanca?|Tijeras|Termómetro|Pila|Globo|Las tijeras funcionan mediante palancas.
+13|Para reducir la fuerza necesaria en una palanca interesa…|Aumentar el brazo de la potencia|Eliminar el punto de apoyo|Reducir el brazo de potencia|Aumentar la resistencia|Un brazo mayor permite vencer la misma resistencia con menos fuerza.`;
+const qs=raw.split('\n').map((l,i)=>{let [t,q,c,a,b,d,e,diagram]=l.split('|');let opts=[c,a,b,d],shift=(i*7+1)%4;return {t:+t,q,c,opts:opts.slice(shift).concat(opts.slice(0,shift)),e,diagram}});let answers={};try{answers=JSON.parse(localStorage.getItem('aula-fuerzas-v1')||'{}')}catch(e){}let idx=0,chosen=null,errors=null;const $=id=>document.getElementById(id),topic=$('topic');topic.add(new Option('Todos los contenidos ('+qs.length+')','all'));topics.forEach((t,i)=>topic.add(new Option(t,i)));const ids=()=>qs.map((q,i)=>i).filter(i=>(topic.value==='all'||qs[i].t===+topic.value)&&(!errors||errors.includes(i)));const save=()=>{try{localStorage.setItem('aula-fuerzas-v1',JSON.stringify(answers))}catch(e){}};const has=i=>Object.prototype.hasOwnProperty.call(answers,i);function el(tag,txt,cls){let n=document.createElement(tag);n.textContent=txt;if(cls)n.className=cls;return n}function render(){let list=ids(),id=list[idx],q=qs[id],done=list.filter(has).length,right=list.filter(i=>answers[i]===qs[i].c).length,wrong=done-right;$('ok').textContent=right;$('bad').textContent=wrong;$('grade').textContent=done?(10*right/done).toFixed(1)+'/10':'—';$('status').textContent=(errors?'Repaso de fallos':'Progreso')+' · '+done+' de '+list.length;$('progress').max=list.length||1;$('progress').value=done;let area=$('question'),feedback=$('feedback');area.replaceChildren();feedback.replaceChildren();if(q){area.append(el('small','Pregunta '+(idx+1)+' de '+list.length+' · '+topics[q.t]),el('h2',q.q));if(q.diagram)area.append(el('div',q.diagram,'diagram'));q.opts.forEach((o,j)=>{let b=el('button',String.fromCharCode(65+j)+'. '+o,'option');if(has(id)){b.disabled=true;if(o===q.c)b.classList.add('good');else if(answers[id]===o)b.classList.add('bad')}else{if(chosen===o)b.classList.add('selected');b.onclick=()=>{chosen=o;render()}}area.append(b)});if(has(id)){feedback.append(el('b',answers[id]===q.c?'¡Correcto!':'Respuesta incorrecta'),el('div',q.e))}else{let b=el('button','Comprobar respuesta','primary');b.disabled=chosen===null;b.onclick=()=>{answers[id]=chosen;save();render()};area.append(b)}}if(done===list.length&&list.length)feedback.append(el('p','Bloque completado. '+right+' de '+list.length+' aciertos.'));$('prev').disabled=idx<=0;$('next').disabled=idx>=list.length-1;$('retry').disabled=!wrong;$('back').hidden=!errors;let summary=$('summary');summary.replaceChildren();topics.forEach((t,i)=>{let all=qs.filter(q=>q.t===i).length,ok=qs.filter((q,j)=>q.t===i&&answers[j]===q.c).length;let row=el('div','','line');row.append(el('span',t),el('b',ok+'/'+all));let bar=el('progress','');bar.max=all;bar.value=ok;summary.append(row,bar)})}topic.onchange=()=>{idx=0;chosen=null;errors=null;render()};$('prev').onclick=()=>{idx--;chosen=null;render()};$('next').onclick=()=>{idx++;chosen=null;render()};$('retry').onclick=()=>{errors=ids().filter(i=>has(i)&&answers[i]!==qs[i].c);errors.forEach(i=>delete answers[i]);idx=0;chosen=null;save();render()};$('back').onclick=()=>{errors=null;idx=0;chosen=null;render()};$('reset').onclick=()=>{if(confirm('¿Borrar respuestas de este bloque?')){ids().forEach(i=>delete answers[i]);idx=0;chosen=null;save();render()}};render();</script></html>
