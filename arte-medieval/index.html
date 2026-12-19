@@ -1,185 +1,103 @@
 <!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Laboratorio de arte medieval · Santiago</title>
-<meta name="theme-color" content="#183c48">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cuaderno de arte medieval | Santiago · 1.º ESO</title><meta name="theme-color" content="#193b44">
 <style>
-:root{--ink:#19343b;--muted:#60767a;--bg:#f4f7f5;--paper:#fff;--green:#25765e;--gold:#aa7438;--line:#d5e0dc;--wrong:#b74444;--right:#237b55}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
-header{background:#183c48;color:white;padding:28px max(20px,calc((100vw - 1140px)/2));}
-header p{opacity:.83;margin:6px 0 0}.eyebrow{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800}
-h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.13;margin:6px 0}h2{font-size:1.45rem;margin:0 0 10px}h3{margin:8px 0}
-main{max-width:1160px;margin:auto;padding:20px}.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
-button,.tab{border:1px solid #aac3bb;background:white;color:var(--ink);padding:11px 15px;border-radius:12px;font-weight:750;cursor:pointer;font:inherit}
-button:hover,.tab:hover{border-color:var(--green)}button.primary,.tab[aria-selected=true]{background:var(--green);color:white;border-color:var(--green)}
-section.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:18px;box-shadow:0 4px 16px #0e3c3b0a}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.mini{font-size:.92rem;color:var(--muted)}
-section#intro p{margin:8px 0}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.fact{background:#eff5f1;border-radius:12px;padding:12px}
-.fact b{display:block;color:#175b49}.cardtitle{color:var(--green);text-transform:uppercase;letter-spacing:.07em;font-size:.78rem;font-weight:800}
-#figureHolder{background:#e8eff0;border:1px solid #d3dedf;border-radius:14px;overflow:hidden;padding:7px}
-#figureHolder svg{display:block;width:100%;height:auto;max-height:510px}
-#sceneDescription{font-weight:550;margin:8px 0 14px}
-.legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
-.legendItem{background:#f0f5f2;padding:8px 12px;border-radius:9px;font-size:.95rem}
-.legendItem b{color:#17624e}
-.practice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px}
-.field{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:11px;padding:9px}
-.field label{font-weight:800;color:var(--green);min-width:25px}.field input{width:100%;min-width:0;border:0;border-bottom:1px solid #9cadad;background:transparent;font:inherit;padding:5px}
-.field input:focus{outline:2px solid #6aa991;outline-offset:3px}
-.correct{border-color:var(--right);background:#edf8f1}.incorrect{border-color:var(--wrong);background:#fff1f0}
-.buttons{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.result{font-weight:750;min-height:1.7em;margin-top:10px}
-.note{border-left:4px solid var(--gold);background:#fff8eb;padding:10px 12px;border-radius:4px;margin-top:12px}
-details{border:1px solid var(--line);border-radius:11px;padding:10px 13px;margin:8px 0;background:#fbfdfb}summary{cursor:pointer;font-weight:750}
-.comparison{width:100%;border-collapse:collapse;font-size:.9rem}.comparison th,.comparison td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
-.comparison th{background:#e9f1ed}.quizq{border-top:1px solid var(--line);padding:14px 0}.quizq label{display:block;margin:6px 0}
-.badge{display:inline-block;background:#dceee5;color:#145d47;padding:3px 8px;border-radius:20px;font-size:.8rem;font-weight:800}
-.footer{font-size:.85rem;color:var(--muted);text-align:center;margin:25px 0 30px}
-#studyContent[hidden],#examContent[hidden],#tipsContent[hidden],#legend[hidden],#formArea[hidden]{display:none}
-.pin circle{fill:#fff;stroke:#134d59;stroke-width:3}.pin text{fill:#173b48;font-size:17px;font-family:Arial,sans-serif;text-anchor:middle;font-weight:900;dominant-baseline:middle}.pin line{stroke:#153d4a;stroke-width:2}
-@media(max-width:720px){.hero,.three{grid-template-columns:1fr}.legend,.practice{grid-template-columns:1fr}section.panel{padding:14px}main{padding:12px}}
-@media print{header{background:white!important;color:black;padding:8px 0}body{background:white}main{max-width:none;padding:0}.toolbar,.buttons,.noPrint,#intro{display:none!important}.panel{box-shadow:none!important;border:0!important;break-inside:avoid;padding:8px!important}#figureHolder{background:white;break-inside:avoid}#figureHolder svg{max-height:410px}#legend{display:none!important}#formArea{display:grid!important}input{border-bottom:1px solid black!important}#examContent{display:none!important}h1{font-size:23px}h2{font-size:19px}}
+:root{--ink:#1d3d47;--muted:#5e7478;--green:#226a54;--blue:#306d9b;--sand:#af763a;--bg:#f4f6f5;--border:#d9e3df;--white:#fff}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.53 system-ui,-apple-system,Arial,sans-serif}
+header{background:#193b44;color:white;padding:28px max(16px,calc((100vw - 1120px)/2))}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.12;margin:7px 0}h2{font-size:1.52rem;margin:5px 0 12px}h3{margin:12px 0 6px;font-size:1.15rem}p{margin:7px 0 12px}main{max-width:1160px;margin:auto;padding:16px}
+nav{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:0;background:#f4f6f5;padding:12px 0;z-index:20}
+button,.action{display:inline-block;font:inherit;border:1px solid #aac1b9;background:white;border-radius:12px;padding:10px 14px;cursor:pointer;color:var(--ink);text-decoration:none;font-weight:650}
+button:hover,.action:hover{border-color:var(--green)}button.primary,.action.primary{background:var(--green);color:white;border-color:var(--green)}
+section.panel,article.panel{background:white;border:1px solid var(--border);border-radius:18px;padding:20px;margin:12px 0;box-shadow:0 3px 14px #143b4409}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pill{display:inline-block;font-size:.81rem;padding:4px 10px;background:#dcece3;border-radius:30px;font-weight:750;color:#1b604d}
+.eyebrow{letter-spacing:.13em;text-transform:uppercase;font-size:.8rem;font-weight:800;opacity:.8}
+.muted{color:var(--muted);font-size:.92rem}.card{border:1px solid var(--border);border-radius:13px;padding:15px;background:#fcfdfc}.card strong{color:var(--green)}
+.styleBox{border-left:5px solid var(--green);background:#f0f7f3;border-radius:8px;padding:13px;margin:9px 0}
+.styleBox.gothic{border-left-color:var(--blue);background:#eef5fa}.styleBox.islamic{border-left-color:var(--sand);background:#fbf4e9}
+.photo{width:100%;height:220px;object-fit:cover;border-radius:11px;background:#eee}.caption{font-size:.83rem;color:#63757b}
+dt{font-weight:760;color:#205d4b;margin-top:8px}dd{margin:1px 0 7px}.terms{display:grid;grid-template-columns:1fr 1fr;column-gap:23px}
+.compare{border-collapse:collapse;width:100%;font-size:.93rem}.compare th,.compare td{border-bottom:1px solid var(--border);padding:10px;text-align:left;vertical-align:top}.compare th{background:#e8f1ed}
+.quizCard{border-bottom:1px solid var(--border);padding:12px 0}.quizCard label{display:block;margin:6px 0}.result{font-weight:750;color:#1c6b51;min-height:1.6em}
+.practiceRow{display:grid;grid-template-columns:1fr 1fr;gap:16px}.exercise{border:1px solid var(--border);border-radius:14px;padding:12px;background:#fafdfb}.exercise h3{margin-top:0}
+.exercise ol{padding-left:20px}.exercise input[type=text]{font:inherit;width:100%;padding:8px;border:1px solid #abbeba;border-radius:8px;margin:4px 0 8px}
+.section{scroll-margin-top:85px}.hint{background:#fff7e8;border-left:4px solid #b57d3e;padding:12px;border-radius:5px}
+details{border:1px solid var(--border);border-radius:10px;padding:9px 12px;margin:8px 0}summary{cursor:pointer;font-weight:750}
+footer{color:var(--muted);font-size:.85rem;text-align:center;padding:20px}
+@media(max-width:720px){.grid,.split,.terms,.practiceRow{grid-template-columns:1fr}section.panel,article.panel{padding:14px}nav{position:static}.photo{height:170px}}
+@media print{body{background:white}header{background:white;color:black;padding:5px}main{padding:0}nav,.noPrint{display:none!important}.panel{box-shadow:none!important;border:0!important;break-inside:avoid}.section{scroll-margin:0}.quizCard label{margin:2px}.exercise{break-inside:avoid}.photo{max-height:140px}}
 </style></head>
-<body>
-<header><div class="eyebrow">Historia · 1.º ESO · Fichas y práctica</div><h1>Detectives del arte medieval</h1><p>Románico · Gótico · Islámico — estudia las partes, oculta las pistas y comprueba lo que sabes.</p></header>
-<div style="background:#fff7e7;color:#233f43;padding:15px 20px;text-align:center;border-bottom:3px solid #e1b46c;font:600 16px system-ui"><a style="color:#175b49" href="./fotografias.html">📷 NUEVO: entrar en el cuaderno ampliado con 12 fotografías de edificios reales, teoría y ejercicios mudos</a></div><div style="background:#e8f4ec;padding:13px 18px;text-align:center;border-bottom:2px solid #8fc1a6;font:700 16px system-ui"><a href="./plantas.html" style="color:#17624e">🏛️ NUEVO · Ejercicios de plantas reales de iglesias y catedrales, con modo examen mudo</a></div><main>
-<div class="toolbar noPrint" role="tablist" aria-label="Secciones">
-<button class="tab primary" data-view="study" aria-selected="true">📚 Fichas con dibujos</button>
-<button class="tab" data-view="exam" aria-selected="false">📝 Examen tipo test</button>
-<button class="tab" data-view="tips" aria-selected="false">🔍 Cómo reconocer cada estilo</button>
-<button onclick="window.print()">🖨️ Imprimir ficha muda</button>
-</div>
-<section id="intro" class="panel"><div class="hero"><div><div class="cardtitle">El objetivo de Santiago</div><h2>Reconocer las partes en una imagen</h2><p>No basta con memorizar nombres: hay que saber <b>dónde está cada parte</b> y cómo distinguir los tres estilos.</p><p class="mini">Método: ① Mira el dibujo con las soluciones. ② Estudia los nombres. ③ Pulsa «Ficha muda». ④ Escribe cada parte. ⑤ Corrige. ⑥ Repite hasta acertarlas todas.</p></div><div class="three"><div class="fact"><b>Románico</b>Muros gruesos, arco de medio punto, poca luz.</div><div class="fact"><b>Gótico</b>Altura, arco apuntado, vidrieras.</div><div class="fact"><b>Islámico</b>Arcos de herradura, patio, mihrab.</div></div></div></section>
-<div id="studyContent">
-<section class="panel"><div class="cardtitle">Elige un dibujo para estudiar</div><div class="toolbar" id="sceneTabs" style="margin-top:10px"></div>
-<div class="hero"><div><h2 id="sceneTitle"></h2><p id="sceneDescription"></p><div id="sceneTheory"></div><div class="note" id="sceneMemory"></div></div>
-<div><div id="figureHolder" aria-label="Dibujo arquitectónico con números que señalan elementos"></div><p class="mini">Los números señalan elementos concretos. Estudia dónde está cada uno y después completa la ficha muda.</p></div></div>
-<div class="buttons noPrint"><button class="primary" id="showAnswers" onclick="setMode('study')">Ver nombres</button><button id="hideAnswers" onclick="setMode('practice')">Ficha muda</button><button onclick="clearFields()">Borrar respuestas</button><button onclick="window.print()">Imprimir ficha muda</button></div>
-<h3 id="modeTitle">Soluciones del dibujo</h3><div id="legend" class="legend"></div>
-<div id="formArea" hidden><p>Escribe el nombre de cada número. Se aceptan algunas variantes sin tildes.</p><div id="answers" class="practice"></div><div class="buttons noPrint"><button class="primary" onclick="checkAnswers()">Corregir ficha</button><button onclick="revealAnswers()">Ver solución</button></div><p id="score" class="result" aria-live="polite"></p></div>
-</section>
-<section class="panel"><h2>Lo imprescindible que debe entender</h2><div class="three">
-<div><h3>⛪ Románico</h3><p>Siglos <b>XI y XII</b> principalmente. Iglesias fuertes y pesadas, con <b>arcos de medio punto</b> y <b>bóvedas de cañón</b>. Los muros se sujetan mediante <b>contrafuertes</b>. Planta de cruz latina, con ábside y crucero.</p></div>
-<div><h3>🪟 Gótico</h3><p>Desde el <b>siglo XII</b>. Catedrales más altas y luminosas. <b>Arco apuntado (ojival)</b>, <b>bóveda de crucería</b>, <b>arbotantes</b> y grandes <b>vidrieras</b> y <b>rosetones</b>.</p></div>
-<div><h3>🕌 Islámico</h3><p>En al-Ándalus, especialmente entre los <b>siglos VIII y XV</b>. La <b>mezquita</b> tiene patio, fuente para abluciones, sala de oración, muro de alquibla y mihrab. Abundan los <b>arcos de herradura</b> y la decoración geométrica.</p></div>
-</div><div class="note"><b>Importante:</b> Las imágenes del libro aportadas aquí desarrollan sobre todo el románico. Los dibujos y contenidos de gótico e islámico son materiales didácticos originales añadidos para preparar la prueba; no son reproducciones de sus páginas.</div></section>
-</div>
-<section id="examContent" class="panel" hidden><h2>Mini examen de identificación</h2><p>Marca una respuesta en cada pregunta. Al final verás las correctas y la explicación.</p><div id="quiz"></div><div class="buttons"><button class="primary" onclick="gradeQuiz()">Corregir examen</button><button onclick="renderQuiz()">Repetir examen</button></div><p id="quizScore" class="result" aria-live="polite"></p></section>
-<section id="tipsContent" class="panel" hidden><h2>La chuleta para identificar una fotografía</h2>
-<table class="comparison"><thead><tr><th>Qué veo</th><th>Románico</th><th>Gótico</th><th>Islámico</th></tr></thead><tbody>
-<tr><td>Arcos</td><td>De medio punto: semicircular</td><td>Apuntado: termina en punta</td><td>De herradura o lobulados (entre otros)</td></tr>
-<tr><td>Techo</td><td>Bóveda de cañón</td><td>Bóveda de crucería</td><td>Techos variados; cúpulas en algunos edificios</td></tr>
-<tr><td>Soportes</td><td>Muro grueso y contrafuerte</td><td>Pilares, arbotantes y contrafuertes</td><td>Columnas y pilares; arquerías</td></tr>
-<tr><td>Luz</td><td>Ventanas pequeñas</td><td>Vidrieras grandes y rosetón</td><td>Patios y vanos diversos</td></tr>
-<tr><td>Decoración</td><td>Relieves en portadas, capiteles, frescos</td><td>Esculturas naturalistas, vidrieras</td><td>Geometría, vegetales, caligrafía, azulejería</td></tr>
-</tbody></table>
-<h3>Cómo contestar si el profesor pone una foto</h3>
-<ol><li><b>Identifico</b> si es iglesia, catedral, mezquita, portada, planta o pintura.</li><li><b>Me fijo en el arco</b>: redondo, apuntado o de herradura.</li><li><b>Señalo las partes</b> con su nombre exacto.</li><li><b>Justifico</b> el estilo con dos características visibles.</li></ol>
-<details><summary>¿Qué es el ábside?</summary>Zona de la cabecera de una iglesia, normalmente semicircular, donde suele situarse el altar.</details>
-<details><summary>¿Qué diferencia hay entre crucero y transepto?</summary>El transepto es la nave transversal que cruza la nave longitudinal. El crucero es el espacio donde ambas se cruzan.</details>
-<details><summary>¿Qué diferencia hay entre arbotante y contrafuerte?</summary>El arbotante gótico es un arco exterior que transmite empujes; el contrafuerte es el apoyo macizo que los recibe o refuerza el muro.</details>
-<details><summary>¿Qué diferencia hay entre mihrab y minbar?</summary>El mihrab es el nicho que señala la dirección de la oración; el minbar es el púlpito de la mezquita.</details>
-<details><summary>¿Qué es el Pantocrátor y qué son los tetramorfos?</summary>El Pantocrátor representa a Cristo en majestad. Los tetramorfos representan simbólicamente a los cuatro evangelistas: Mateo (hombre o ángel), Marcos (león), Lucas (buey) y Juan (águila).</details>
-</section>
-<div class="footer">Material de práctica para 1.º ESO · Diseños esquemáticos originales, no a escala · Funciona sin iniciar sesión · La autocorrección ocurre en el dispositivo.</div>
-</main>
-<template id="romChurch"><svg viewBox="0 0 800 440" role="img" aria-label="Esquema de iglesia románica en corte"><rect width="800" height="440" fill="#e8f3f5"/><rect y="335" width="800" height="105" fill="#d8d1b6"/>
-<path d="M92 205L375 70L683 195L683 347L92 347Z" fill="#d0aa78" stroke="#674a35" stroke-width="5"/><path d="M92 205L375 70L375 145L92 271Z" fill="#9c674b" stroke="#674a35" stroke-width="3"/><path d="M375 70L683 195L683 255L375 145Z" fill="#9d6546" stroke="#674a35" stroke-width="3"/>
-<path d="M194 333V217Q262 139 335 217V333" fill="#f3e5c4" stroke="#876644" stroke-width="13"/><path d="M336 333V185Q410 113 483 185V333" fill="#f8ecd5" stroke="#876644" stroke-width="15"/>
-<path d="M491 333V232Q544 172 599 232V333" fill="#f6e5c9" stroke="#876644" stroke-width="10"/>
-<path d="M343 184Q409 114 474 184" fill="none" stroke="#4d6a71" stroke-width="11"/>
-<rect x="105" y="185" width="28" height="150" fill="#e6c997" stroke="#745437" stroke-width="3"/><rect x="610" y="193" width="25" height="142" fill="#e6c997" stroke="#745437" stroke-width="3"/>
-<path d="M76 332L102 332L102 267L76 281Z" fill="#b68e64" stroke="#75543d" stroke-width="3"/><path d="M637 332L668 332L668 275L637 263Z" fill="#b68e64" stroke="#75543d" stroke-width="3"/>
-<path d="M338 147V91L375 52L412 91V147Z" fill="#c19a6c" stroke="#684a31" stroke-width="4"/><path d="M375 52L375 30" stroke="#62412c" stroke-width="4"/>
-<rect x="155" y="237" width="27" height="40" rx="13" fill="#78a8a9" stroke="#5d593e" stroke-width="5"/><rect x="651" y="240" width="20" height="39" rx="10" fill="#78a8a9" stroke="#5d593e" stroke-width="4"/>
-<path d="M660 333Q729 322 718 289Q709 265 683 268L683 335Z" fill="#c89d6d" stroke="#715338" stroke-width="5"/>
-<g id="pins"></g></svg></template>
-<template id="romPlan"><svg viewBox="0 0 800 440" role="img" aria-label="Planta de cruz latina, vista desde arriba"><rect width="800" height="440" fill="#edf3ee"/>
-<path d="M88 156H450V82H584V156H660Q752 220 660 284H584V358H450V284H88Z" fill="#e9d8b8" stroke="#765c48" stroke-width="15"/>
-<path d="M103 189H661M103 248H661M451 95V347M574 95V347" fill="none" stroke="#a28563" stroke-width="4" stroke-dasharray="10 14"/>
-<path d="M135 157V284M210 157V284M285 157V284M360 157V284" stroke="#6b594b" stroke-width="15" stroke-linecap="round"/>
-<path d="M451 158H580V284H451Z" fill="#e6c49c" opacity=".8"/>
-<path d="M659 168Q731 220 659 272" fill="none" stroke="#8d543c" stroke-width="8"/>
-<path d="M116 215H430" stroke="#7b7856" stroke-width="5"/><path d="M451 95H575M451 346H575" stroke="#967b5f" stroke-width="8"/>
-<g id="pins"></g></svg></template>
-<template id="romPortal"><svg viewBox="0 0 800 440" role="img" aria-label="Portada románica con tímpano y arquivoltas"><rect width="800" height="440" fill="#e2ece9"/><rect x="85" y="28" width="630" height="383" fill="#cbb18d" stroke="#876947" stroke-width="5"/>
-<path d="M170 395V234A230 230 0 0 1 630 234V395" fill="#aa8a6e" stroke="#725744" stroke-width="13"/><path d="M213 395V236A187 187 0 0 1 587 236V395" fill="#d7bb93" stroke="#8d7053" stroke-width="11"/><path d="M252 395V238A148 148 0 0 1 548 238V395" fill="#ad7555" stroke="#66513d" stroke-width="9"/>
-<path d="M273 237A127 127 0 0 1 527 237Z" fill="#e5c79f" stroke="#765f4b" stroke-width="5"/>
-<circle cx="399" cy="176" r="32" fill="#be9c72" stroke="#65503d" stroke-width="4"/><path d="M399 209L364 235H435Z" fill="#a76b53"/><circle cx="330" cy="213" r="10" fill="#ae735a"/><circle cx="469" cy="213" r="10" fill="#ae735a"/>
-<rect x="275" y="264" width="250" height="28" fill="#e8cfaa" stroke="#6f533c" stroke-width="4"/>
-<rect x="275" y="295" width="105" height="101" fill="#8a654d"/><rect x="420" y="295" width="105" height="101" fill="#8a654d"/>
-<rect x="381" y="285" width="38" height="111" fill="#dec4a5" stroke="#725b47" stroke-width="5"/>
-<path d="M248 259V397M555 259V397" stroke="#6b5744" stroke-width="21"/><path d="M249 271L249 392M552 271L552 392" stroke="#e1c59c" stroke-width="12"/>
-<g id="pins"></g></svg></template>
-<template id="gothFacade"><svg viewBox="0 0 800 440" role="img" aria-label="Fachada esquemática de catedral gótica"><rect width="800" height="440" fill="#e9f3f8"/><rect y="395" width="800" height="45" fill="#d9d4c6"/>
-<path d="M146 394V135L190 42L242 135V394Z" fill="#bdc2c0" stroke="#647884" stroke-width="5"/><path d="M553 394V135L605 42L654 135V394Z" fill="#bdc2c0" stroke="#647884" stroke-width="5"/>
-<path d="M247 394V147L401 67L550 147V394Z" fill="#e3ddd2" stroke="#657a85" stroke-width="6"/><path d="M250 145L401 55L551 145" fill="none" stroke="#657884" stroke-width="9"/>
-<circle cx="400" cy="194" r="67" fill="#649db0" stroke="#576d82" stroke-width="10"/><circle cx="400" cy="194" r="20" fill="#f2bc70"/><path d="M400 130V260M338 194H462M356 148L443 240M356 240L443 148" stroke="#f3d09a" stroke-width="7"/>
-<path d="M314 394V329Q341 264 370 329V394M374 394V326Q399 255 425 326V394M430 394V329Q457 264 486 329V394" fill="#8597a1" stroke="#526473" stroke-width="7"/>
-<path d="M166 216V178Q194 136 223 178V216M570 216V178Q604 136 635 178V216" fill="#85b5c3" stroke="#577987" stroke-width="7"/>
-<path d="M176 86V62M605 86V62M401 55V35" stroke="#5e7481" stroke-width="5"/>
-<path d="M268 284L530 284M268 306L530 306M257 122L542 122" stroke="#8998a1" stroke-width="8"/>
-<path d="M286 275L315 251L344 275M454 275L485 251L514 275" fill="none" stroke="#536f7f" stroke-width="5"/>
-<g id="pins"></g></svg></template>
-<template id="gothNave"><svg viewBox="0 0 800 440" role="img" aria-label="Corte de catedral gótica y sus soportes"><rect width="800" height="440" fill="#eaf3f8"/><rect y="354" width="800" height="86" fill="#e3dac7"/>
-<path d="M110 354V155Q243 46 385 150Q531 46 674 155V354" fill="#e4ddd0" stroke="#788595" stroke-width="8"/>
-<path d="M176 351V166Q245 97 312 166V351M453 351V166Q523 97 594 166V351" fill="#a5d6e0" stroke="#6b8997" stroke-width="10"/>
-<path d="M245 100Q278 172 385 218Q492 172 523 100M176 164L385 215L594 164" fill="none" stroke="#566f80" stroke-width="11"/>
-<path d="M109 200Q54 202 49 316M673 200Q736 203 746 316" fill="none" stroke="#678393" stroke-width="19"/><path d="M40 315V356H95V298M710 298V355H764V315" fill="#b1a99d" stroke="#6f7a80" stroke-width="5"/>
-<rect x="115" y="214" width="60" height="95" fill="#79b8c5" stroke="#67828f" stroke-width="6"/><path d="M145 218V308M115 263H175" stroke="#f8db93" stroke-width="4"/>
-<rect x="596" y="214" width="60" height="95" fill="#79b8c5" stroke="#67828f" stroke-width="6"/><path d="M626 218V308M597 263H655" stroke="#f8db93" stroke-width="4"/>
-<rect x="315" y="270" width="140" height="80" fill="#d4c7b2" stroke="#777b7e" stroke-width="5"/><path d="M316 268Q386 185 455 268" fill="#8ac4d5" stroke="#648395" stroke-width="7"/>
-<g id="pins"></g></svg></template>
-<template id="islamMosque"><svg viewBox="0 0 800 440" role="img" aria-label="Mezquita esquemática con patio y sala de oración"><rect width="800" height="440" fill="#edf3e6"/>
-<rect x="71" y="80" width="649" height="292" rx="4" fill="#e8d1a7" stroke="#8c7155" stroke-width="11"/>
-<rect x="94" y="100" width="270" height="250" fill="#b5dcd0" stroke="#8d8663" stroke-width="5"/>
-<rect x="394" y="103" width="305" height="245" fill="#f6e9d0" stroke="#9d845a" stroke-width="4"/>
-<path d="M384 98V357M465 105V341M546 105V341M627 105V341" stroke="#be996f" stroke-width="10"/>
-<g fill="none" stroke="#926744" stroke-width="8"><path d="M405 185Q432 133 461 185Q482 194 501 180Q525 131 545 185"/><path d="M547 185Q566 133 588 185Q607 193 627 185Q650 130 684 185"/><path d="M405 267Q430 218 459 267Q480 279 501 267Q522 218 545 267"/><path d="M547 267Q568 217 589 267Q607 278 628 267Q648 219 684 267"/></g>
-<circle cx="226" cy="224" r="44" fill="#7eafad" stroke="#688884" stroke-width="10"/><circle cx="226" cy="224" r="20" fill="#d6e8e4"/>
-<path d="M390 92V354M700 93V353" stroke="#6c715a" stroke-width="8"/>
-<path d="M702 205H727Q749 224 727 243H702" fill="#c28c6d" stroke="#8a604b" stroke-width="5"/>
-<rect x="651" y="270" width="38" height="67" fill="#bd9b73" stroke="#84684d" stroke-width="4"/>
-<rect x="85" y="40" width="61" height="72" fill="#c2aa80" stroke="#846950" stroke-width="4"/><path d="M82 40L116 13L149 40Z" fill="#9e8d67"/><path d="M112 13V0" stroke="#896e49" stroke-width="4"/>
-<path d="M340 385L340 405M340 405H520" stroke="#727e64" stroke-width="3"/>
-<g id="pins"></g></svg></template>
-<script>
-const scenes=[
-{id:'romChurch',title:'1. Iglesia románica en corte',tag:'Románico',desc:'Aprende a localizar las piezas que hacen que una iglesia románica sea sólida y poco luminosa.',theory:['Los muros son gruesos y las ventanas, pequeñas.','El arco de medio punto parece media circunferencia.','La bóveda de cañón es como un túnel semicircular.'],memory:'TRUCO: románico = redondo y robusto.',parts:[['Bóveda de cañón',408,163,'boveda'],['Arco de medio punto',256,198,'arco semicircular'],['Contrafuerte',80,298,'refuerzo exterior'],['Cimborrio',379,89,'torre sobre el crucero'],['Muro grueso',610,308,'muro'],['Ventana pequeña',662,256,'vano pequeño'],['Ábside',711,303,'cabecera']]},
-{id:'romPlan',title:'2. Planta de cruz latina',tag:'Románico',desc:'Una planta es el edificio visto desde arriba, como si quitáramos el tejado.',theory:['La nave central recorre la iglesia desde la entrada hasta la cabecera.','El transepto cruza la nave central.','El crucero es el punto exacto donde se cruzan las dos naves.'],memory:'TRUCO: TRANSEPTO = brazo de la cruz; CRUCERO = cruce.',parts:[['Nave central',305,220,'nave'],['Nave lateral',280,174,'lateral'],['Transepto',481,117,'transversal'],['Crucero',512,220,'interseccion'],['Ábside',689,218,'cabecera'],['Fachada principal',92,220,'entrada']]},
-{id:'romPortal',title:'3. Portada románica',tag:'Románico',desc:'La escultura se coloca en la entrada para enseñar escenas religiosas.',theory:['Las arquivoltas son los arcos decorados que rodean la puerta.','El tímpano es el espacio semicircular que queda sobre el dintel.','El parteluz es la columna que divide la puerta en dos.'],memory:'TRUCO: tímpano ARRIBA; dintel HORIZONTAL; jambas A LOS LADOS.',parts:[['Arquivoltas',202,154,'arcos de portada'],['Tímpano',401,195,'semicirculo decorado'],['Dintel',330,278,'pieza horizontal'],['Parteluz',402,341,'columna central'],['Jamba',249,342,'lateral de puerta'],['Capitel',246,255,'remate de columna']]},
-{id:'gothFacade',title:'4. Fachada de catedral gótica',tag:'Gótico',desc:'Las catedrales góticas buscan altura y luz. Mira las puntas de sus arcos y el gran círculo de cristal.',theory:['El arco apuntado u ojival acaba en punta.','El rosetón es una gran ventana circular decorada con vidrieras.','Las torres y pináculos resaltan la verticalidad.'],memory:'TRUCO: gótico = puntiagudo, alto y luminoso.',parts:[['Rosetón',400,193,'ventana circular'],['Arco apuntado',399,332,'ojival'],['Torre',192,152,'campanario'],['Pináculo',606,53,'remate puntiagudo'],['Vidriera',601,194,'cristal coloreado'],['Portada',400,375,'puerta principal'],['Fachada principal',517,271,'frente del edificio']]},
-{id:'gothNave',title:'5. Interior y soportes góticos',tag:'Gótico',desc:'Observa cómo una cubierta alta descarga su peso hacia soportes exteriores, dejando hueco para las vidrieras.',theory:['La bóveda de crucería se forma con nervios que se cruzan.','El arbotante es un arco exterior que transmite los empujes.','El contrafuerte recibe esos empujes y refuerza el edificio.'],memory:'TRUCO: arbotante = ARCO EXTERIOR; contrafuerte = APOYO MACIZO.',parts:[['Bóveda de crucería',385,192,'nervios cruzados'],['Arbotante',72,247,'arco exterior'],['Contrafuerte',66,333,'apoyo exterior'],['Vidriera',143,264,'cristal'],['Arco apuntado',384,245,'ojival'],['Pilar',466,314,'soporte vertical']]},
-{id:'islamMosque',title:'6. Mezquita y arte islámico',tag:'Islámico',desc:'Esquema didáctico de una mezquita tradicional. Su distribución puede variar entre edificios y épocas.',theory:['El alminar o minarete es la torre desde la que se llama a la oración.','El patio o sahn suele incluir una fuente para las abluciones.','La sala de oración alberga filas de fieles. El muro de alquibla indica la orientación de la oración y el mihrab señala esa dirección.'],memory:'TRUCO: ALMINAR = torre; MIHRAB = nicho; ALQUIBLA = muro de orientación.',parts:[['Alminar',117,55,'minarete'],['Patio o sahn',170,158,'patio'],['Fuente de abluciones',227,226,'fuente'],['Sala de oración',559,315,'haram'],['Arco de herradura',434,173,'herradura'],['Muro de alquibla',700,306,'qibla'],['Mihrab',722,222,'nicho'],['Minbar',668,304,'pulpito']]}];
-let active=0,mode='study';
-function norm(v){return v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim()}
-function equivalent(given,entry){let a=norm(given), names=[entry[0],entry[3]];return names.some(n=>norm(n)===a)}
-function init(){let tabs=document.getElementById('sceneTabs');scenes.forEach((s,i)=>{let b=document.createElement('button');b.textContent=s.tag+' '+(i+1);b.onclick=()=>loadScene(i);b.id='sceneTab'+i;tabs.appendChild(b)});loadScene(0);renderQuiz()}
-function loadScene(i){active=i;let s=scenes[i];document.getElementById('sceneTitle').textContent=s.title;document.getElementById('sceneDescription').textContent=s.desc;document.getElementById('sceneTheory').innerHTML='<ul>'+s.theory.map(t=>'<li>'+t+'</li>').join('')+'</ul>';document.getElementById('sceneMemory').textContent=s.memory;document.getElementById('figureHolder').innerHTML=document.getElementById(s.id).innerHTML;let svg=document.querySelector('#figureHolder svg'),pinGroup=svg.querySelector('#pins');s.parts.forEach((p,j)=>{let g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','pin');let c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',p[1]);c.setAttribute('cy',p[2]);c.setAttribute('r','17');let t=document.createElementNS('http://www.w3.org/2000/svg','text');t.setAttribute('x',p[1]);t.setAttribute('y',p[2]+1);t.textContent=j+1;g.append(c,t);pinGroup.appendChild(g)});document.getElementById('legend').innerHTML=s.parts.map((p,j)=>'<div class="legendItem"><b>'+(j+1)+'.</b> '+p[0]+'</div>').join('');document.getElementById('answers').innerHTML=s.parts.map((p,j)=>'<div class="field"><label for="p'+j+'">'+(j+1)+'.</label><input id="p'+j+'" autocomplete="off" placeholder="Nombre de la parte" /></div>').join('');document.querySelectorAll('#sceneTabs button').forEach((b,j)=>b.className=j===i?'primary':'');setMode('study')}
-function setMode(m){mode=m;document.getElementById('legend').hidden=m!=='study';document.getElementById('formArea').hidden=m!=='practice';document.getElementById('modeTitle').textContent=m==='study'?'Soluciones del dibujo':'Ficha muda: completa cada número';document.getElementById('score').textContent=''}
-function clearFields(){document.querySelectorAll('#answers input').forEach(x=>{x.value='';x.parentElement.className='field'});document.getElementById('score').textContent=''}
-function checkAnswers(){let s=scenes[active],points=0;s.parts.forEach((p,j)=>{let x=document.getElementById('p'+j);let ok=equivalent(x.value,p);if(ok)points++;x.parentElement.className='field '+(ok?'correct':'incorrect')});document.getElementById('score').textContent='Resultado: '+points+' de '+s.parts.length+' identificaciones correctas.'}
-function revealAnswers(){scenes[active].parts.forEach((p,j)=>document.getElementById('p'+j).value=p[0]);checkAnswers()}
-const questions=[
-['¿Qué elemento románico tiene forma de medio círculo?',['Arco de medio punto','Arco apuntado','Arbotante','Rosetón'],0,'El arco románico más característico es semicircular.'],
-['En una planta de cruz latina, ¿qué es el transepto?',['La cabecera semicircular','La nave transversal','La torre del campanario','La puerta principal'],1,'El transepto cruza la nave longitudinal.'],
-['¿Qué parte es el espacio donde se cruzan la nave y el transepto?',['Crucero','Ábside','Jamba','Dintel'],0,'Se llama crucero al espacio de intersección.'],
-['¿Qué son las arquivoltas?',['Las ventanas circulares','Los arcos decorados de una portada','Los nervios de una bóveda','Los soportes de un patio'],1,'Las arquivoltas rodean la puerta en forma de arcos sucesivos.'],
-['¿Dónde se sitúa normalmente el tímpano?',['Sobre el dintel de la portada','Bajo el suelo de la iglesia','En el patio exterior','En la torre'],0,'El tímpano es el espacio semicircular sobre la puerta.'],
-['¿Qué elemento gótico permite transmitir empujes desde la nave al exterior?',['Arbotante','Parteluz','Alminar','Mihrab'],0,'El arbotante es un arco exterior de descarga.'],
-['¿Cómo es un arco ojival?',['Apuntado','Semicircular','En forma de herradura','Rectangular'],0,'El arco ojival termina en punta.'],
-['¿Qué es un rosetón gótico?',['Una ventana circular con tracería','Una capilla subterránea','Una torre octogonal','Un púlpito'],0,'Los rosetones iluminan las fachadas.'],
-['¿Qué cubierta es especialmente típica del gótico?',['Bóveda de crucería','Bóveda de cañón','Tejado plano de madera','Cúpula nervada califal'],0,'Los nervios cruzados caracterizan la bóveda de crucería.'],
-['¿Para qué sirve el mihrab en una mezquita?',['Señalar la dirección de la oración','Llamar a la oración desde una torre','Alojar la fuente de abluciones','Guardar los libros'],0,'Es un nicho que marca la orientación de la oración.'],
-['¿Qué es el alminar?',['Una torre','Un patio','Un muro','Un altar'],0,'El alminar es la torre de la mezquita.'],
-['¿Dónde se realizan habitualmente las abluciones antes de la oración?',['En una fuente o lugar de abluciones','En el rosetón','En el ábside','En el cimborrio'],0,'La fuente de abluciones suele estar en el patio.'],
-['¿Qué es el muro de alquibla?',['El muro que marca la orientación de la oración','El muro que divide dos naves','La entrada a la sacristía','La pared de la torre'],0,'El muro de alquibla marca la dirección de La Meca.'],
-['En la portada románica, ¿qué pieza horizontal está sobre la puerta?',['Dintel','Rosetón','Arbotante','Crucero'],0,'El dintel es la pieza horizontal superior de la entrada.'],
-['¿Qué estilo se reconoce por muros gruesos y ventanas pequeñas?',['Románico','Gótico','Islámico','Renacentista'],0,'Las iglesias románicas destacan por su solidez y poca luz.'],
-['¿Qué elemento vertical refuerza un muro por fuera?',['Contrafuerte','Tímpano','Nave','Alminar'],0,'El contrafuerte es un refuerzo macizo exterior.']
+<body><header><span class="eyebrow">Cuaderno definitivo · 1.º ESO</span><h1>Arte medieval — Guía visual y exámenes</h1><p>Islámico · Románico · Gótico | Teoría esencial, imágenes reales, plantas, ejercicios mudos y autocorrección.</p></header>
+<main><nav class="noPrint" aria-label="Ir a una sección">
+<a class="action" href="#criterios">🎯 Qué entra</a><a class="action" href="#islamico">🕌 Islámico</a><a class="action" href="#romanico">⛪ Románico</a><a class="action" href="#gotico">🏰 Gótico</a><a class="action" href="#imagenes">📷 Fotografías</a><a class="action" href="#plantas">🗺️ Plantas</a><a class="action" href="#examen">📝 Examen</a></nav>
+<section id="criterios" class="panel section"><span class="pill">Según la libreta de Santiago</span><h2>1. Lo que el profesor ha señalado</h2>
+<p>El examen se centra en <b>reconocer las características principales y saber identificarlas en imágenes</b>. Los apuntes señalan expresamente estas páginas y este vocabulario:</p>
+<div class="grid"><div class="card"><strong>Arte islámico</strong><p>Páginas <b>128 y 129</b>. Reconocer arcos, decoración y edificios.</p></div><div class="card"><strong>Arte románico</strong><p>Páginas <b>152-155</b>. Arquitectura y elementos de portada y pintura.</p></div><div class="card"><strong>Arte gótico</strong><p>Páginas <b>184-187</b>. Reconocer sus elementos en imágenes.</p></div></div>
+<p class="hint"><b>Prioridad de estudio:</b> primero aprende el vocabulario de la libreta; después identifica las partes sobre fotografías reales y plantas. El contenido de las páginas 184-187 y 128-129 no se ha adjuntado completo: la teoría de gótico e islámico se amplía con conocimientos generales de nivel 1.º ESO, y no se presenta como copia literal del libro.</p></section>
+<section id="islamico" class="panel section"><span class="pill">Ficha 1 · Páginas indicadas 128-129</span><h2>2. Arte islámico</h2>
+<div class="split"><div><div class="styleBox islamic"><b>Reconócelo en 5 segundos</b><p>Arcos de herradura y lobulados, yeserías, motivos geométricos, arquerías y decoración muy trabajada. En al-Ándalus destacan la Mezquita de Córdoba y la Alhambra de Granada.</p></div><h3>Vocabulario exacto de la libreta</h3><dl class="terms">
+<dt>Arco de herradura</dt><dd>Arco curvo que se cierra hacia dentro por debajo de la semicircunferencia. Muy característico del arte andalusí.</dd>
+<dt>Alfiz</dt><dd>Moldura o recuadro rectangular que rodea un arco.</dd>
+<dt>Arco lobulado</dt><dd>Arco cuyo contorno está formado por varios lóbulos curvos.</dd>
+<dt>Yesería</dt><dd>Decoración tallada o moldeada en yeso, con motivos geométricos, vegetales o escritos.</dd>
+<dt>Mocárabe</dt><dd>Decoración tridimensional formada por pequeños prismas o alveolos colgantes, como un panal.</dd>
+<dt>Sebka</dt><dd>Decoración geométrica de rombos entrelazados, característica de algunas construcciones almohades.</dd>
+<dt>Alicatado</dt><dd>Revestimiento hecho con piezas de cerámica esmaltada, a menudo con formas geométricas.</dd></dl></div>
+<div><img class="photo" style="height:300px" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Alhambra%20-%20Court%20of%20the%20Lions.jpg?width=900" alt="Patio de los Leones, Alhambra"><p class="caption">Patio de los Leones de la Alhambra, Granada. Fotografía enlazada desde Wikimedia Commons.</p>
+<h3>Partes habituales de una mezquita</h3><p><b>Alminar</b>: torre para la llamada a la oración. <b>Sahn</b>: patio. <b>Fuente de abluciones</b>: purificación. <b>Haram</b>: sala de oración. <b>Muro de alquibla</b>: orienta hacia La Meca. <b>Mihrab</b>: nicho que señala esa dirección. <b>Minbar</b>: púlpito de predicación.</p>
+<div class="hint"><b>Truco:</b> alfiz = marco; sebka = rombos; mocárabe = panal; alicatado = azulejos; yesería = yeso decorado.</div></div></div>
+<h3>Autoestudio de vocabulario islámico</h3><div id="vocabulary"></div></section>
+<section id="romanico" class="panel section"><span class="pill">Ficha 2 · Libro, páginas 152-155</span><h2>3. Arte románico</h2>
+<div class="split"><div><div class="styleBox"><b>Reconócelo en 5 segundos</b><p>Arquitectura maciza, muros gruesos, pocas ventanas, <b>arcos de medio punto</b> (semicírculos), <b>bóvedas de cañón</b> y <b>contrafuertes</b>.</p></div>
+<h3>Partes que debe señalar</h3><dl class="terms">
+<dt>Nave central</dt><dd>Espacio longitudinal principal.</dd><dt>Naves laterales</dt><dd>Espacios paralelos a la central.</dd><dt>Transepto</dt><dd>Nave que cruza transversalmente la iglesia.</dd><dt>Crucero</dt><dd>Lugar donde se cruzan nave y transepto.</dd><dt>Ábside</dt><dd>Cabecera, generalmente semicircular, donde suele situarse el altar.</dd><dt>Cimborrio</dt><dd>Torre o estructura elevada sobre el crucero.</dd>
+<dt>Contrafuerte</dt><dd>Refuerzo exterior de un muro.</dd><dt>Torre campanario</dt><dd>Torre donde se sitúan las campanas.</dd>
+<dt>Tímpano</dt><dd>Espacio semicircular decorado sobre la puerta.</dd><dt>Arquivoltas</dt><dd>Arcos decorados que rodean una portada.</dd><dt>Dintel</dt><dd>Pieza horizontal sobre la entrada.</dd><dt>Jamba</dt><dd>Elemento lateral que enmarca la puerta.</dd><dt>Parteluz</dt><dd>Columna central que divide una puerta en dos.</dd><dt>Capitel</dt><dd>Parte superior de una columna, frecuentemente decorada.</dd></dl>
+</div><div><img class="photo" style="height:300px" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/San%20Mart%C3%ADn%20de%20Fr%C3%B3mista%202011.jpg?width=900" alt="Iglesia de San Martín de Frómista"><p class="caption">Ejemplo para reconocer iglesia románica. La imagen se carga desde Wikimedia Commons.</p><h3>Escultura y pintura</h3><p>La escultura románica se concentra en portadas y capiteles. Sus imágenes religiosas tienen función didáctica; predomina el simbolismo y la rigidez.</p><p>En pintura se emplean colores intensos, figuras frontales, pocos efectos de profundidad y temas religiosos. El <b>Pantocrátor</b> representa a Cristo en majestad, a menudo rodeado por una <b>mandorla</b>.</p>
+<p><b>Tetramorfos</b>: Mateo = hombre o ángel; Marcos = león; Lucas = buey; Juan = águila.</p><div class="hint"><b>Truco:</b> románico = <b>redondo, robusto y religioso</b>.</div></div></div></section>
+<section id="gotico" class="panel section"><span class="pill">Ficha 3 · Páginas indicadas 184-187</span><h2>4. Arte gótico</h2><div class="split"><div><div class="styleBox gothic"><b>Reconócelo en 5 segundos</b><p>Edificios más altos y luminosos, <b>arcos apuntados u ojivales</b>, <b>bóvedas de crucería</b>, <b>arbotantes</b>, grandes <b>vidrieras</b> y <b>rosetones</b>.</p></div><dl class="terms">
+<dt>Arco apuntado</dt><dd>Arco formado por dos curvas que se encuentran en punta.</dd>
+<dt>Bóveda de crucería</dt><dd>Cubierta de piedra reforzada por nervios que se cruzan.</dd>
+<dt>Arbotante</dt><dd>Arco exterior que transmite los empujes de la bóveda hacia un contrafuerte.</dd>
+<dt>Contrafuerte</dt><dd>Apoyo que recibe esos empujes.</dd>
+<dt>Pináculo</dt><dd>Remate vertical y puntiagudo que puede decorar y añadir peso a los soportes.</dd>
+<dt>Rosetón</dt><dd>Ventana circular decorada.</dd>
+<dt>Vidriera</dt><dd>Cristal coloreado que deja entrar luz.</dd>
+<dt>Tracería</dt><dd>Entramado de piedra que divide los huecos de ventanas y rosetones.</dd>
+<dt>Girola</dt><dd>Pasillo que rodea el coro o el altar mayor en muchas catedrales.</dd><dt>Capillas radiales</dt><dd>Capillas dispuestas alrededor de la girola o de la cabecera.</dd></dl></div>
+<div><img class="photo" style="height:300px" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/South%20rose%20window%20of%20Chartres%20Cathedral01.jpg?width=900" alt="Rosetón gótico de la catedral de Chartres"><p class="caption">Detalle de un rosetón gótico. Fotografía enlazada desde Wikimedia Commons.</p><div class="hint"><b>Truco:</b> gótico = <b>punta, altura y luz</b>. Un arbotante es un arco exterior; un contrafuerte es un refuerzo macizo.</div></div></div></section>
+<section id="imagenes" class="panel section"><span class="pill">Práctica 1</span><h2>5. Ejercicios con fotografías reales</h2><p>Hay una colección de <b>12 fotografías</b> de iglesias, portadas, pinturas, catedrales, mezquitas y palacios. Santiago puede colocar números encima de la imagen, escribir las partes y consultar las pistas.</p>
+<div class="grid"><div class="card"><strong>Románico</strong><p>San Martín de Frómista, portada de Moissac y Pantocrátor de Taüll.</p></div><div class="card"><strong>Gótico</strong><p>Chartres, Notre-Dame, vidrieras y estructuras góticas.</p></div><div class="card"><strong>Islámico</strong><p>Mezquita de Córdoba, arcos decorados y Patio de los Leones.</p></div></div>
+<p class="noPrint"><a class="action primary" href="./fotografias.html">Abrir fichas con fotografías reales</a></p><p class="muted">En esa página encontrarás el botón «Modo examen mudo», que oculta las soluciones. La colocación de puntos sobre la fotografía se comprueba visualmente con las pistas, no se puntúa automáticamente.</p></section>
+<section id="plantas" class="panel section"><span class="pill">Práctica 2</span><h2>6. Plantas de iglesias y catedrales</h2><p>Señala sobre plantas auténticas: <b>nave central, naves laterales, transepto, crucero, cabecera, ábside, coro, girola y capillas radiales</b>.</p><div class="grid"><div class="card"><strong>San Martín de Frómista</strong><p>Planta románica.</p></div><div class="card"><strong>Catedral de Amiens</strong><p>Planta gótica.</p></div><div class="card"><strong>Chartres y Reims</strong><p>Dos plantas góticas para comparar.</p></div></div>
+<div class="hint"><b>Cómo estudiarlas:</b> nave = parte alargada; transepto = brazo que cruza; crucero = intersección; ábside = extremo de la cabecera; girola = pasillo que rodea el coro.</div><p class="noPrint"><a class="action primary" href="./plantas.html">Abrir ejercicios mudos de plantas</a></p></section>
+<section id="examen" class="panel section"><span class="pill">Práctica 3</span><h2>7. Mini examen de repaso</h2><p>Contesta sin mirar. Pulsa «Corregir» para ver la puntuación y la explicación.</p><div id="quiz"></div><div class="noPrint"><button class="primary" onclick="grade()">Corregir</button> <button onclick="initQuiz()">Repetir</button></div><p class="result" id="score" aria-live="polite"></p></section>
+<section class="panel"><h2>8. Simulacro escrito breve</h2><p>Antes de terminar, responde de memoria y justifica tus respuestas con una característica visible.</p><div class="practiceRow">
+<div class="exercise"><h3>Ejercicio A. Identifica el estilo</h3><ol><li>Arco ojival y grandes vidrieras: ________</li><li>Muro grueso y bóveda de cañón: ________</li><li>Alfiz y arco de herradura: ________</li><li>Sebka y mocárabes: ________</li></ol></div>
+<div class="exercise"><h3>Ejercicio B. Define</h3><ol><li>Alfiz</li><li>Arbotante</li><li>Ábside</li><li>Girola</li><li>Yesería</li></ol></div>
+<div class="exercise"><h3>Ejercicio C. Analiza una planta</h3><p>Explica qué son el transepto, el crucero, el ábside y la girola y en qué zona de la planta buscarías cada uno.</p></div>
+<div class="exercise"><h3>Ejercicio D. Comenta una imagen</h3><p>«Esta imagen representa una ________. Pertenece al arte ________ porque observo ________ y ________. El elemento señalado es ________ y se utilizaba para ________.»</p></div></div>
+<details class="noPrint"><summary>Ver solucionario de ejemplo</summary><p><b>A:</b> 1 gótico; 2 románico; 3 islámico; 4 islámico. <b>B:</b> consulta las fichas anteriores. <b>C:</b> transepto = nave transversal; crucero = intersección con la nave longitudinal; ábside = cabecera, normalmente semicircular; girola = pasillo que rodea el coro. <b>D:</b> la respuesta depende de la imagen concreta.</p></details></section>
+<section class="panel"><h2>Orden para estudiar deprisa</h2><div class="grid"><div class="card"><strong>1. Primer repaso</strong><p>Leer las tres fichas y memorizar los 7 términos islámicos de la libreta.</p></div><div class="card"><strong>2. Memoria visual</strong><p>Completar las fotografías y plantas en modo examen mudo.</p></div><div class="card"><strong>3. Comprobación</strong><p>Hacer el mini examen, corregir errores y repetir únicamente lo que haya fallado.</p></div></div></section>
+<footer>Cuaderno de Santiago · Historia, 1.º ESO · Referencias principales: páginas del libro aportadas en el chat y criterios copiados en su libreta. Las fotografías proceden de archivos enlazados de Wikimedia Commons y requieren conexión. <a href="https://github.com/noeliaferram/aula-interactiva/tree/main/arte-medieval">Ver archivos en GitHub</a>.</footer>
+</main><script>
+const terms=[["Arco de herradura","Curva que se cierra hacia dentro por debajo del semicírculo"],["Alfiz","Marco rectangular que rodea un arco"],["Arco lobulado","Arco formado por varios lóbulos curvos"],["Yesería","Decoración hecha en yeso"],["Mocárabe","Adorno de pequeños elementos colgantes como panal"],["Sebka","Red decorativa de rombos entrelazados"],["Alicatado","Revestimiento con piezas de cerámica esmaltada"]];
+document.getElementById('vocabulary').innerHTML=terms.map(([t,d],i)=>'<details><summary>'+(i+1)+'. '+t+' — ¿sabes qué es?</summary><p>'+d+'</p></details>').join('');
+const qs=[
+["¿Qué decoración está formada por rombos entrelazados?",["Sebka","Alicatado","Yesería","Arquivolta"],0,"La sebka dibuja una red geométrica de rombos."],
+["¿Qué término describe un marco rectangular que rodea un arco?",["Mocárabe","Alfiz","Mihrab","Ábside"],1,"El alfiz encuadra el arco."],
+["¿Qué decoración parece un panal formado por piezas colgantes?",["Yesería","Alicatado","Mocárabe","Dintel"],2,"Los mocárabes forman volúmenes pequeños y colgantes."],
+["¿Cómo se denomina un revestimiento de piezas cerámicas esmaltadas?",["Alicatado","Sebka","Contrafuerte","Transepto"],0,"El alicatado emplea piezas cerámicas."],
+["¿Qué elemento románico parece un medio círculo?",["Arco apuntado","Arco de medio punto","Arbotante","Rosetón"],1,"El arco de medio punto forma media circunferencia."],
+["¿Dónde se unen la nave y el transepto?",["Girola","Ábside","Crucero","Alminar"],2,"El crucero es la zona de intersección."],
+["¿Qué pieza está sobre la puerta en una portada románica?",["Tímpano","Girola","Mihrab","Pináculo"],0,"El tímpano ocupa el espacio semicircular sobre la entrada."],
+["¿Qué elemento sostiene empujes de una catedral gótica desde el exterior mediante un arco?",["Capitel","Arbotante","Dintel","Parteluz"],1,"El arbotante es un arco exterior de descarga."],
+["¿Qué caracteriza a una bóveda gótica de crucería?",["Nervios que se cruzan","Cubierta totalmente plana","Forma de túnel simple","Ausencia de soportes"],0,"Los nervios de piedra se cruzan en la cubierta."],
+["¿Qué es el rosetón?",["Un nicho de oración","Una torre","Una ventana circular","Una puerta lateral"],2,"El rosetón es una gran ventana circular decorada."],
+["¿Qué es el mihrab de una mezquita?",["La torre","Un nicho que señala la dirección de la oración","Un patio","Una puerta monumental"],1,"El mihrab indica la orientación de oración."],
+["¿Qué espacio sirve para circular alrededor del coro en algunas catedrales?",["Girola","Crucero","Transepto","Cimborrio"],0,"La girola rodea el coro o cabecera."]
 ];
-function renderQuiz(){document.getElementById('quizScore').textContent='';document.getElementById('quiz').innerHTML=questions.map((q,i)=>'<div class="quizq"><strong>'+(i+1)+'. '+q[0]+'</strong>'+q[1].map((v,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"> '+v+'</label>').join('')+'<p class="mini" id="feedback'+i+'"></p></div>').join('')}
-function gradeQuiz(){let n=0;questions.forEach((q,i)=>{let picked=document.querySelector('input[name="q'+i+'"]:checked'),f=document.getElementById('feedback'+i);if(picked&&+picked.value===q[2]){n++;f.textContent='✓ '+q[3];f.style.color='#237b55'}else{f.textContent='✗ '+q[3]+' Respuesta: '+q[1][q[2]]+'.';f.style.color='#a23d3d'}});document.getElementById('quizScore').textContent='Has acertado '+n+' de '+questions.length+'. Nota orientativa: '+(n*10/questions.length).toFixed(1).replace('.',',')+'/10.'}
-document.querySelectorAll('[data-view]').forEach(btn=>btn.addEventListener('click',()=>{let view=btn.dataset.view;document.getElementById('studyContent').hidden=view!=='study';document.getElementById('examContent').hidden=view!=='exam';document.getElementById('tipsContent').hidden=view!=='tips';document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-selected',b===btn?'true':'false'));window.scrollTo({top:0,behavior:'smooth'})}));
-init();
+function initQuiz(){document.getElementById('score').textContent='';document.getElementById('quiz').innerHTML=qs.map((q,i)=>'<div class="quizCard"><b>'+(i+1)+'. '+q[0]+'</b>'+q[1].map((o,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"> '+o+'</label>').join('')+'<p class="muted" id="fb'+i+'"></p></div>').join('')}
+function grade(){let score=0;qs.forEach((q,i)=>{const a=document.querySelector('input[name="q'+i+'"]:checked'),f=document.getElementById('fb'+i);const ok=a&&+a.value===q[2];if(ok)score++;f.textContent=(ok?'✓ ':'✗ ')+q[3]+(ok?'':' Respuesta: '+q[1][q[2]]);f.style.color=ok?'#1e7759':'#ac4242'});document.getElementById('score').textContent='Has acertado '+score+' de '+qs.length+'. Nota orientativa: '+(10*score/qs.length).toFixed(1).replace('.',',')+'/10.'}initQuiz();
 </script></body></html>
